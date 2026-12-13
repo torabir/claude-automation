@@ -90,6 +90,10 @@ Notably absent from the dependencies: any LLM SDK. All model calls go through a 
 - AI-generated imagery in the pipeline output is **labeled as AI-generated** in the published metadata — it is never presented as authentic archival material.
 - This repo is a sanitized extraction: personal data, business figures, and channel identities are deliberately left out.
 
+<p align="center">
+  <img src="docs/images/claude-estimate-meme.jpg" alt="Meme: when Claude tells you the project will take 2-4 weeks to complete" width="480">
+</p>
+
 ## License
 
 [MIT](LICENSE) — take the patterns, adapt the templates.
